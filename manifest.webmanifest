@@ -1,0 +1,9 @@
+{
+  "name": "TravelLikeU",
+  "short_name": "TravelLikeU",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8fa",
+  "theme_color": "#102b46",
+  "description": "TravelLikeU — des voyages conçus autour de tes envies."
+}

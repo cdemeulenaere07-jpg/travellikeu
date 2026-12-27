@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#142b49">
+<meta name="description" content="TravelLikeU — crée des voyages personnalisés selon tes envies.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>TravelLikeU — Your trip. Your way.</title>
+<style>
+:root{--navy:#142b49;--blue:#3478c8;--sky:#eaf2fb;--ink:#17263a;--muted:#718096;--line:#e7edf4;--bg:#f6f8fb;--white:#fff;--green:#23856d;--shadow:0 12px 32px rgba(20,43,73,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:520px;min-height:100dvh;margin:auto;background:var(--bg);padding-bottom:88px;position:relative}.top{background:var(--navy);color:white;padding:22px 20px 26px;border-radius:0 0 26px 26px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.4px}.logo{height:36px;width:36px;border-radius:12px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:19px}.topline{display:flex;justify-content:space-between;align-items:center}.hello{margin-top:27px}.hello small{color:#c6d4e5}.hello h1{font-size:27px;line-height:1.15;margin:7px 0}.hello p{margin:0;color:#d2deeb;font-size:14px}.content{padding:20px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:5px 0 13px}.sectionhead h2{font-size:18px;margin:0}.muted{color:var(--muted);font-size:13px}.hero{border-radius:22px;overflow:hidden;background:linear-gradient(130deg,#1d4773,#3c83c9);color:white;padding:20px;position:relative;box-shadow:var(--shadow)}.hero:after{content:"✈";position:absolute;right:17px;top:14px;font-size:76px;opacity:.16;transform:rotate(-18deg)}.hero h2{font-size:21px;margin:0 0 8px;max-width:260px}.hero p{font-size:13px;line-height:1.5;color:#e3edf8;max-width:270px;margin:0 0 16px}.btn{border:0;border-radius:13px;padding:13px 16px;background:var(--blue);color:white;font-weight:700;box-shadow:0 5px 14px rgba(52,120,200,.18)}.btn.white{background:white;color:var(--navy)}.btn.ghost{background:#edf3fa;color:var(--navy);box-shadow:none}.btn.full{width:100%}.btn:disabled{opacity:.55;cursor:not-allowed}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:white;border-radius:30px;padding:8px 12px;color:#526174;font-size:12px}.triplist{display:grid;gap:12px}.tripcard{display:flex;gap:13px;background:white;padding:11px;border:1px solid var(--line);border-radius:17px;align-items:center}.tripthumb{width:74px;height:74px;border-radius:13px;display:grid;place-items:center;font-size:30px;background:linear-gradient(145deg,#d9e8f7,#9fc2e6)}.tripcard h3{margin:0 0 5px;font-size:15px}.tripcard p{margin:0;color:var(--muted);font-size:12px}.tripcard .arrow{margin-left:auto;color:var(--blue);font-size:22px}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:76px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}.nav button{background:none;border:0;color:#8390a0;font-size:11px;display:grid;gap:4px;justify-items:center}.nav button span{font-size:20px}.nav button.active{color:var(--blue);font-weight:800}.page{display:none}.page.active{display:block}.formcard,.panel{background:white;border:1px solid var(--line);border-radius:19px;padding:17px;margin-bottom:13px}.formtitle{font-size:20px;margin:0 0 5px}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:13px;font-weight:700;color:#405168}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe6ef;border-radius:12px;padding:13px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #3478c81a}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:flex;flex-wrap:wrap;gap:8px}.choice label{border:1px solid var(--line);padding:9px 11px;border-radius:30px;font-size:12px;color:#536276}.choice input{accent-color:var(--blue)}.choice label:has(input:checked){background:var(--sky);border-color:#9fc1e7;color:var(--navy)}.pagehead{padding:22px 20px 5px}.pagehead h1{margin:0 0 6px;font-size:25px}.pagehead p{margin:0;color:var(--muted);font-size:13px}.result-hero{background:linear-gradient(135deg,#173b63,#4e8cc8);border-radius:20px;color:white;padding:20px;margin-bottom:14px}.result-hero h2{margin:0 0 6px}.stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.stat{background:#ffffff20;border-radius:11px;padding:9px 11px;font-size:12px}.day{background:white;border:1px solid var(--line);border-radius:17px;padding:15px;margin-bottom:11px}.day h3{margin:0 0 12px;font-size:16px}.activity{display:flex;gap:10px;margin:11px 0}.time{font-size:11px;color:var(--blue);font-weight:800;width:65px;padding-top:2px}.activity strong{font-size:13px}.activity p{font-size:12px;color:var(--muted);margin:4px 0 0;line-height:1.4}.tag{display:inline-block;background:#edf5ff;color:#326ca9;border-radius:20px;padding:5px 8px;font-size:11px;margin:3px 4px 0 0}.empty{text-align:center;padding:35px 20px;color:var(--muted)}.empty b{display:block;color:var(--ink);margin:10px}.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#142b49;color:white;padding:11px 16px;border-radius:12px;font-size:13px;display:none;z-index:10;max-width:90%;text-align:center}.profileicon{width:66px;height:66px;border-radius:22px;background:var(--sky);display:grid;place-items:center;font-size:30px;margin-bottom:14px}.smallnote{font-size:11px;color:var(--muted);line-height:1.5}.back{border:0;background:none;color:var(--blue);font-weight:700;padding:0 0 14px}.hidden{display:none!important}
+@media(min-width:520px){body{padding:18px 0}.app{border-radius:28px;overflow:hidden;box-shadow:0 18px 60px #10253c20;min-height:calc(100dvh - 36px)}.nav{bottom:18px;border-radius:0 0 28px 28px}}
+
+/* TravelLikeU Premium — luxe océan, blanc et photographie immersive */
+:root{
+ --navy:#102b46;--blue:#176f9d;--sky:#e9f5fa;--ink:#142b3c;--muted:#718493;
+ --line:#e1ebf0;--bg:#f4f8fa;--white:#fff;--green:#23856d;
+ --shadow:0 16px 42px rgba(16,43,70,.10)
+}
+body{background:linear-gradient(180deg,#edf5f8 0,#f7fafb 42%,#f4f8fa 100%);letter-spacing:-.1px}
+.app{background:transparent}
+.top{
+ position:relative;isolation:isolate;overflow:hidden;
+ min-height:330px;padding:24px 21px 34px;border-radius:0 0 32px 32px;
+ background:linear-gradient(180deg,rgba(8,34,56,.42),rgba(8,34,56,.88)),
+ url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85') center 48%/cover;
+ box-shadow:0 18px 40px rgba(12,48,72,.16)
+}
+.top:after{content:"";position:absolute;z-index:-1;inset:auto -12% -110px 35%;height:220px;border-radius:50%;background:#ffffff12;filter:blur(2px)}
+.brand{font-size:17px;letter-spacing:-.6px;text-shadow:0 2px 12px #001a2c55}
+.logo{height:39px;width:39px;border-radius:14px;background:rgba(255,255,255,.96);color:#125579;box-shadow:0 6px 20px #001a2c33}
+.topline>div:last-child{padding:7px 10px;border:1px solid #ffffff50;border-radius:30px;background:#ffffff18;backdrop-filter:blur(10px)}
+.hello{margin-top:57px;max-width:360px}
+.hello small{font-size:10px;letter-spacing:1.8px;font-weight:800;color:#d7edf6}
+.hello h1{font-size:35px;letter-spacing:-1.3px;line-height:1.05;margin:12px 0}
+.hello p{font-size:14px;line-height:1.6;color:#e3f0f5;max-width:290px}
+.content{padding:22px 19px}
+.hero{
+ min-height:230px;padding:25px 21px;border-radius:25px;overflow:hidden;
+ background:linear-gradient(90deg,rgba(8,38,61,.88),rgba(12,70,99,.48)),
+ url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85') center/cover;
+ box-shadow:0 17px 36px rgba(12,54,78,.17)
+}
+.hero:after{content:none}
+.hero h2{font-size:24px;line-height:1.12;letter-spacing:-.7px;max-width:260px}
+.hero p{font-size:13px;line-height:1.65;max-width:255px;color:#e8f4f8}
+.btn{border-radius:14px;background:linear-gradient(135deg,#147ba8,#125a83);box-shadow:0 8px 18px rgba(14,94,133,.22);transition:transform .18s ease,box-shadow .18s ease}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn.white{background:#fff;color:#123b55;box-shadow:0 8px 20px #001a2c30}
+.btn.ghost{background:#e8f2f6;color:#174b68;box-shadow:none}
+.sectionhead{margin:8px 0 14px}
+.sectionhead h2{font-size:18px;letter-spacing:-.45px}
+.tripcard,.formcard,.panel,.day{border:1px solid #e4edf1;border-radius:20px;box-shadow:0 8px 24px rgba(20,54,75,.045)}
+.tripcard{padding:12px;transition:transform .18s ease,box-shadow .18s ease}
+.tripcard:active{transform:scale(.99)}
+.tripthumb{border-radius:15px;background:linear-gradient(145deg,#d9eff5,#8dc4d7)}
+.tripcard h3{letter-spacing:-.25px}
+.nav{height:80px;background:rgba(255,255,255,.92);border-top:1px solid #e5eef2;box-shadow:0 -8px 28px #173a5010}
+.nav button{font-size:10px;font-weight:600;gap:5px}
+.nav button span{font-size:21px}
+.nav button.active{color:#14769e}
+.pagehead{padding:25px 20px 8px}
+.pagehead h1{font-size:27px;letter-spacing:-.8px}
+.pagehead p{line-height:1.55}
+.formcard,.panel{padding:19px}
+.formtitle{font-size:21px;letter-spacing:-.55px}
+.field{gap:8px}
+.field label{color:#28475b}
+.field input,.field select,.field textarea{border-color:#dce8ee;border-radius:13px;background:#fbfdfe;padding:14px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#4a9bb9;box-shadow:0 0 0 3px #4a9bb91c}
+.choice label{background:#fbfdfe;border-radius:30px}
+.choice label:has(input:checked){background:#e8f4f8;border-color:#80b8cc;color:#124968}
+.result-hero{
+ background:linear-gradient(135deg,rgba(8,42,66,.94),rgba(18,112,150,.82)),
+ url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1200&q=85') center/cover;
+ border-radius:24px;padding:23px;box-shadow:0 14px 32px #123c551c
+}
+.stat{background:#ffffff24;border:1px solid #ffffff24;backdrop-filter:blur(8px)}
+.day{padding:17px}
+.tag{background:#e8f4f8;color:#176487}
+.profileicon{background:linear-gradient(145deg,#e3f4f8,#c5e3ed);color:#145879}
+.smallnote{line-height:1.6}
+.empty{border:1px dashed #cbdde5;border-radius:18px;background:#ffffff90}
+.toast{background:#103b57;box-shadow:0 8px 25px #09283a30}
+@media(min-width:520px){.top{border-radius:28px 28px 32px 32px}.nav{bottom:18px}}
+
+
+.inspiration-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.inspiration-card{height:170px;border-radius:18px;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;padding:13px;color:white;box-shadow:0 10px 24px #123c5520;overflow:hidden}
+.inspiration-card span{font-size:9px;letter-spacing:1.5px;font-weight:800;color:#d8f0f7;margin-bottom:5px}
+.inspiration-card b{font-size:14px;line-height:1.2;max-width:145px}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <section id="homePage" class="page active">
+    <header class="top">
+      <div class="topline"><div class="brand"><div class="logo">✈</div>TravelLikeU</div><div style="font-size:12px;color:#d5e2ef">FR · EN · ES</div></div>
+      <div class="hello"><small>TON PROCHAIN VOYAGE COMMENCE ICI</small><h1>Voyage à ta façon.</h1><p>Des idées qui te ressemblent, un itinéraire pensé pour toi.</p></div>
+    </header>
+    <main class="content">
+      <div class="hero"><h2>Prêt à découvrir le monde ?</h2><p>Indique tes envies et crée un programme de voyage personnalisé en quelques instants.</p><button class="btn white" onclick="showPage('createPage')">✦ Créer mon voyage</button></div>
+      <div style="height:25px"></div>
+      <div class="sectionhead"><h2>Mes voyages</h2><button class="btn ghost" style="padding:8px 11px;font-size:12px" onclick="showPage('tripsPage')">Tout voir</button></div>
+      <div id="homeTrips" class="triplist"></div>
+      <div style="height:22px"></div>
+      <div class="sectionhead"><h2>Voyager selon tes envies</h2></div>
+      <div class="chips"><span class="chip">🏛 Culture</span><span class="chip">🏖 Plages</span><span class="chip">🥘 Gastronomie</span><span class="chip">🌿 Nature</span><span class="chip">🎒 Aventure</span></div>
+      <div style="height:25px"></div>
+      <div class="sectionhead"><h2>Inspirations du moment</h2><span class="muted">À explorer</span></div>
+      <div class="inspiration-grid">
+        <article class="inspiration-card" style="background-image:linear-gradient(180deg,transparent 35%,rgba(7,31,48,.82)),url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=85')"><span>GRÈCE</span><b>Escapade en Méditerranée</b></article>
+        <article class="inspiration-card" style="background-image:linear-gradient(180deg,transparent 35%,rgba(7,31,48,.82)),url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=85')"><span>OCÉAN INDIEN</span><b>Parenthèse turquoise</b></article>
+      </div>
+
+    </main>
+  </section>
+
+  <section id="createPage" class="page">
+    <div class="pagehead"><button class="back" onclick="showPage('homePage')">← Retour</button><h1>Créons ton voyage</h1><p>Quelques informations pour imaginer une escapade qui te ressemble.</p></div>
+    <main class="content">
+      <form id="tripForm" class="formcard">
+        <h2 class="formtitle">Ton prochain départ ✈</h2>
+        <div class="field"><label for="destination">Où souhaites-tu aller ?</label><input id="destination" required placeholder="Ex. Rome, Italie" value=""></div>
+        <div class="two">
+          <div class="field"><label for="start">Date de départ</label><input id="start" type="date" required></div>
+          <div class="field"><label for="end">Date de retour</label><input id="end" type="date" required></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="budget">Budget total (€)</label><input id="budget" type="number" min="1" required placeholder="800"></div>
+          <div class="field"><label for="travelers">Voyageurs</label><select id="travelers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+        </div>
+        <div class="field"><label>Ton style de voyage</label><div class="choice">
+          <label><input type="radio" name="style" value="Culture et découverte" checked> 🏛 Culture</label>
+          <label><input type="radio" name="style" value="Détente et plages"> 🏖 Plages</label>
+          <label><input type="radio" name="style" value="Nature et aventure"> 🌿 Nature</label>
+          <label><input type="radio" name="style" value="Gastronomie"> 🥘 Food</label>
+          <label><input type="radio" name="style" value="Un peu de tout"> ✨ Mix</label>
+        </div></div>
+        <div class="field"><label for="pace">Rythme souhaité</label><select id="pace"><option value="tranquille">Tranquille</option><option value="équilibré" selected>Équilibré</option><option value="intense">Bien rempli</option></select></div>
+        <div class="field"><label for="notes">Une envie particulière ? (facultatif)</label><textarea id="notes" rows="3" placeholder="Ex. beaux points de vue, activités gratuites, endroits locaux…"></textarea></div>
+        <button class="btn full" type="submit">✦ Générer mon itinéraire</button>
+        <p class="smallnote">La version actuelle génère un exemple de démonstration sur ton appareil. Les lieux, prix et horaires doivent être vérifiés avant le départ.</p>
+      </form>
+    </main>
+  </section>
+
+  <section id="resultPage" class="page">
+    <div class="pagehead"><button class="back" onclick="showPage('homePage')">← Accueil</button><h1>Ton itinéraire</h1><p>Une première proposition, à personnaliser selon tes envies.</p></div>
+    <main class="content" id="resultContent"></main>
+  </section>
+
+  <section id="tripsPage" class="page">
+    <div class="pagehead"><h1>Mes voyages</h1><p>Tous tes itinéraires enregistrés sur cet appareil.</p></div>
+    <main class="content"><div id="allTrips" class="triplist"></div><button class="btn full" onclick="showPage('createPage')">＋ Créer un voyage</button></main>
+  </section>
+
+  <section id="profilePage" class="page">
+    <div class="pagehead"><h1>Mon profil</h1><p>Préférences et informations de l'application.</p></div>
+    <main class="content">
+      <div class="panel"><div class="profileicon">🧭</div><h2 style="margin:0 0 5px">Bienvenue sur TravelLikeU</h2><p class="muted">Your trip. Your way.</p></div>
+      <div class="panel"><b>Langue</b><p class="muted">Français · English · Español (interface de démonstration en français)</p></div>
+      <div class="panel"><b>Confidentialité</b><p class="smallnote">Les voyages de cette version sont conservés localement dans le navigateur de ton appareil. Ils ne sont pas envoyés à un serveur.</p></div>
+      <div class="panel"><b>À propos</b><p class="muted">TravelLikeU — prototype de démonstration.</p><button class="btn ghost" onclick="clearTrips()">Effacer mes voyages enregistrés</button></div>
+    </main>
+  </section>
+
+  <nav class="nav">
+    <button class="active" data-page="homePage" onclick="showPage('homePage')"><span>⌂</span>Accueil</button>
+    <button data-page="createPage" onclick="showPage('createPage')"><span>✦</span>Créer</button>
+    <button data-page="tripsPage" onclick="showPage('tripsPage')"><span>🧳</span>Voyages</button>
+    <button data-page="profilePage" onclick="showPage('profilePage')"><span>☻</span>Profil</button>
+  </nav>
+  <div id="toast" class="toast"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let trips=JSON.parse(localStorage.getItem('travellikeu_trips')||'[]');
+let currentTrip=null;
+function save(){localStorage.setItem('travellikeu_trips',JSON.stringify(trips));renderTrips()}
+function showToast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo(0,0);if(id==='tripsPage')renderTrips()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmt(d){return new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}
+function renderTrips(){
+ const html=trips.length?trips.slice().reverse().map(t=>`<div class="tripcard" onclick="openTrip('${t.id}')"><div class="tripthumb">🌍</div><div><h3>${esc(t.destination)}</h3><p>${fmt(t.start)} – ${fmt(t.end)} · ${t.days.length} jour(s)</p><p>Budget indicatif : ${Number(t.budget).toLocaleString('fr-FR')} €</p></div><div class="arrow">›</div></div>`).join(''):'<div class="empty">🌍<b>Aucun voyage pour le moment</b>Crée ton premier itinéraire personnalisé.</div>';
+ $('homeTrips').innerHTML=html;$('allTrips').innerHTML=html;
+}
+function daysBetween(a,b){return Math.max(1,Math.min(14,Math.round((new Date(b)-new Date(a))/86400000)+1))}
+function buildPlan(data){
+ const style=data.style.toLowerCase(),dest=data.destination;
+ const pool = style.includes('plage')?[
+  [['Repérer une plage et profiter du bord de mer','Balade sur le front de mer et pause photo','Dîner dans un restaurant local'],['Découvrir une crique ou un site naturel','Déjeuner et temps libre','Admirer le coucher du soleil']],
+  [['Matinée détente au bord de l’eau','Découverte du quartier historique','Soirée libre']],
+ ]:style.includes('nature')?[
+  [['Balade dans un parc ou espace naturel','Déjeuner dans une adresse locale','Point de vue au coucher du soleil'],['Découverte d’un sentier facile','Pause dans un village voisin','Dîner et repos']],
+  [['Explorer un jardin ou site naturel','Marché ou quartier local','Promenade en soirée']]
+ ]:style.includes('gastronomie')?[
+  [['Découvrir un marché local','Déjeuner autour d’une spécialité régionale','Balade digestive dans le centre'],['Atelier ou dégustation locale','Explorer les commerces gourmands','Choisir une adresse typique pour dîner']],
+  [['Petit-déjeuner dans un café local','Découverte des spécialités du quartier','Soirée libre']]
+ ]:[
+  [['Découvrir le centre historique','Déjeuner dans un restaurant local','Visiter un musée ou monument'],['Explorer un quartier emblématique','Pause café et découverte des boutiques','Promenade en soirée']],
+  [['Visiter un site culturel majeur','Découvrir un marché ou quartier local','Profiter d’un point de vue au coucher du soleil']]
+ ];
+ const names=['Jour découverte','Au rythme de la destination','Une journée à ton image','Dernières découvertes'];
+ const count=data.count;
+ return Array.from({length:count},(_,i)=>{
+  const p=pool[i%pool.length][i%pool[i%pool.length].length];
+  const date=new Date(data.start+'T12:00:00');date.setDate(date.getDate()+i);
+  return {date:date.toISOString().slice(0,10),title:names[i%names.length],activities:[
+   {time:'MATIN',name:p[0],description:`Commence la journée en douceur à ${dest}. Vérifie les conditions d’accès avant de partir.`},
+   {time:'APRÈS-MIDI',name:p[1],description:'Prévois une pause et adapte le programme selon la météo et ton énergie.'},
+   {time:'SOIR',name:p[2],description:'Garde du temps pour profiter de l’ambiance locale. Réservation éventuellement conseillée.'}
+  ]};
+ });
+}
+$('tripForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const start=$('start').value,end=$('end').value;
+ if(end<start){showToast('La date de retour doit être après le départ.');return}
+ const data={id:Date.now().toString(),destination:$('destination').value.trim(),start,end,budget:Number($('budget').value),travelers:$('travelers').value,style:document.querySelector('input[name="style"]:checked').value,pace:$('pace').value,notes:$('notes').value,count:daysBetween(start,end)};
+ data.days=buildPlan(data);data.createdAt=new Date().toISOString();trips.push(data);currentTrip=data;save();renderResult(data);showPage('resultPage');
+});
+function renderResult(t){
+ const perDay=Math.round(t.budget/t.count);
+ $('resultContent').innerHTML=`<div class="result-hero"><div style="font-size:12px;opacity:.8">TON VOYAGE PERSONNALISÉ</div><h2>${esc(t.destination)}</h2><div style="font-size:13px;opacity:.9">${fmt(t.start)} – ${fmt(t.end)} · ${esc(t.travelers)} voyageur(s)</div><div class="stats"><div class="stat">📅 ${t.count} jour(s)</div><div class="stat">💶 ${t.budget.toLocaleString('fr-FR')} € de budget</div><div class="stat">✨ ${esc(t.style)}</div></div></div>
+ <div class="panel"><b>Ton estimation de budget</b><p class="muted">Environ ${perDay.toLocaleString('fr-FR')} € par jour pour le groupe. Estimation indicative saisie par toi, non calculée à partir de tarifs réels.</p><span class="tag">À vérifier avant réservation</span></div>
+ ${t.days.map((d,i)=>`<div class="day"><h3>Jour ${i+1} · ${fmt(d.date)}</h3>${d.activities.map(a=>`<div class="activity"><div class="time">${a.time}</div><div><strong>${esc(a.name)}</strong><p>${esc(a.description)}</p></div></div>`).join('')}</div>`).join('')}
+ <p class="smallnote">Prototype : les activités sont des suggestions génériques, pas des lieux vérifiés ni des recommandations générées par une IA connectée. Vérifie les adresses, disponibilités, tarifs et horaires avant ton voyage.</p>
+ <button class="btn full" onclick="showToast('Voyage enregistré sur cet appareil ✓')">✓ Voyage enregistré</button>
+ <button class="btn ghost full" style="margin-top:9px" onclick="deleteTrip('${t.id}')">Supprimer ce voyage</button>`;
+}
+function openTrip(id){const t=trips.find(x=>x.id===id);if(t){currentTrip=t;renderResult(t);showPage('resultPage')}}
+function deleteTrip(id){trips=trips.filter(t=>t.id!==id);save();showPage('tripsPage');showToast('Voyage supprimé')}
+function clearTrips(){if(confirm('Effacer tous les voyages enregistrés sur cet appareil ?')){trips=[];save();showToast('Voyages effacés')}}
+const today=new Date();const tomorrow=new Date(today);tomorrow.setDate(today.getDate()+1);const after=new Date(today);after.setDate(today.getDate()+4);
+const iso=d=>d.toISOString().slice(0,10);$('start').min=iso(today);$('start').value=iso(tomorrow);$('end').min=iso(tomorrow);$('end').value=iso(after);
+$('start').addEventListener('change',()=>{$('end').min=$('start').value;if($('end').value<=$('start').value){const d=new Date($('start').value+'T12:00:00');d.setDate(d.getDate()+1);$('end').value=iso(d)}});
+renderTrips();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
